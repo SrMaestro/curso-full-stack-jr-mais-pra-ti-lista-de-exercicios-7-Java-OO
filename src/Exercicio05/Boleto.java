@@ -1,3 +1,5 @@
+package Exercicio05;
+
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
@@ -7,7 +9,7 @@ public class Boleto extends FormaPagamento {
     private LocalDate dataVencimento;
 
     public Boleto(String codigoBarras, LocalDate dataVencimento) {
-        super("Boleto Bancário");
+        super("Exercicio05.Boleto Bancário");
         this.codigoBarras = codigoBarras;
         this.dataVencimento = dataVencimento;
     }
@@ -28,7 +30,7 @@ public class Boleto extends FormaPagamento {
         }
 
         if (dataVencimento.isBefore(LocalDate.now())) {
-            throw new PagamentoInvalidoException("Boleto vencido. Data de vencimento: " +
+            throw new PagamentoInvalidoException("Exercicio05.Boleto vencido. Data de vencimento: " +
                     dataVencimento.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")));
         }
 
@@ -47,12 +49,12 @@ public class Boleto extends FormaPagamento {
         System.out.println("Data de vencimento: " +
                 dataVencimento.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")));
         System.out.println("Valor: R$ " + valor);
-        System.out.println("Boleto gerado com sucesso! Pague em qualquer agência bancária.");
+        System.out.println("Exercicio05.Boleto gerado com sucesso! Pague em qualquer agência bancária.");
     }
 
     @Override
     public String toString() {
-        return "Boleto Bancário - Vencimento: " +
+        return "Exercicio05.Boleto Bancário - Vencimento: " +
                 dataVencimento.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")) +
                 " - Código: " + codigoBarras.substring(0, 10) + "...";
     }

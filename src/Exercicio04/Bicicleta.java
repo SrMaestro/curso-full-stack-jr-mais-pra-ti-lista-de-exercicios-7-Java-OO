@@ -1,3 +1,7 @@
+package Exercicio04;
+
+import Exercicio04.IMeioTransporte;
+
 public class Bicicleta implements IMeioTransporte {
     private static final int VELOCIDADE_MAXIMA = 40;
     private static final int VELOCIDADE_MINIMA = 0;
@@ -19,13 +23,13 @@ public class Bicicleta implements IMeioTransporte {
 
         if (novaVelocidade > VELOCIDADE_MAXIMA) {
             throw new OperacaoTransporteException(
-                    String.format("Bicicleta não pode acelerar além de %d km/h. Tentativa: %d km/h",
+                    String.format("Exercicio04.Bicicleta não pode acelerar além de %d km/h. Tentativa: %d km/h",
                             VELOCIDADE_MAXIMA, novaVelocidade)
             );
         }
 
         velocidadeAtual = novaVelocidade;
-        System.out.printf("Bicicleta '%s' acelerou para %d km/h (+%d km/h)%n",
+        System.out.printf("Exercicio04.Bicicleta '%s' acelerou para %d km/h (+%d km/h)%n",
                 tipo, velocidadeAtual, incremento);
     }
 
@@ -39,13 +43,13 @@ public class Bicicleta implements IMeioTransporte {
 
         if (novaVelocidade < VELOCIDADE_MINIMA) {
             throw new OperacaoTransporteException(
-                    String.format("Bicicleta não pode frear abaixo de %d km/h. Tentativa: %d km/h",
+                    String.format("Exercicio04.Bicicleta não pode frear abaixo de %d km/h. Tentativa: %d km/h",
                             VELOCIDADE_MINIMA, novaVelocidade)
             );
         }
 
         velocidadeAtual = novaVelocidade;
-        System.out.printf("Bicicleta '%s' freou para %d km/h (-%d km/h)%n",
+        System.out.printf("Exercicio04.Bicicleta '%s' freou para %d km/h (-%d km/h)%n",
                 tipo, velocidadeAtual, decremento);
     }
 
@@ -56,11 +60,11 @@ public class Bicicleta implements IMeioTransporte {
 
     @Override
     public String getTipo() {
-        return "Bicicleta: " + tipo;
+        return "Exercicio04.Bicicleta: " + tipo;
     }
 
     @Override
     public String toString() {
-        return String.format("Bicicleta '%s' - Velocidade: %d km/h", tipo, velocidadeAtual);
+        return String.format("Exercicio04.Bicicleta '%s' - Velocidade: %d km/h", tipo, velocidadeAtual);
     }
 }

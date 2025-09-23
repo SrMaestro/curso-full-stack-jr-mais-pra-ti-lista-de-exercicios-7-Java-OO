@@ -1,3 +1,10 @@
+import Exercicio01.Produto;
+import Exercicio04.*;
+import Exercicio05.*;
+import Exercicios03.Desenvolvedor;
+import Exercicios03.Funcionario;
+import Exercicios03.Gerente;
+
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -40,7 +47,7 @@ public class Main {
         // Teste 3.1: Nome nulo
         System.out.println("\n3.1 Tentando definir nome nulo:");
         try {
-            Produto produto = new Produto("Produto Válido", 100.00, 5);
+            Produto produto = new Produto("Exercicio01.Produto Válido", 100.00, 5);
             produto.setNome(null);
             System.out.println("✗ Não deveria chegar aqui!");
         } catch (IllegalArgumentException e) {
@@ -50,7 +57,7 @@ public class Main {
         // Teste 3.2: Nome vazio
         System.out.println("\n3.2 Tentando definir nome vazio:");
         try {
-            Produto produto = new Produto("Produto Válido", 100.00, 5);
+            Produto produto = new Produto("Exercicio01.Produto Válido", 100.00, 5);
             produto.setNome("   ");
             System.out.println("✗ Não deveria chegar aqui!");
         } catch (IllegalArgumentException e) {
@@ -60,7 +67,7 @@ public class Main {
         // Teste 3.3: Preço negativo
         System.out.println("\n3.3 Tentando definir preço negativo:");
         try {
-            Produto produto = new Produto("Produto Válido", 100.00, 5);
+            Produto produto = new Produto("Exercicio01.Produto Válido", 100.00, 5);
             produto.setPreco(-50.00);
             System.out.println("✗ Não deveria chegar aqui!");
         } catch (IllegalArgumentException e) {
@@ -70,7 +77,7 @@ public class Main {
         // Teste 3.4: Quantidade em estoque negativa
         System.out.println("\n3.4 Tentando definir quantidade negativa:");
         try {
-            Produto produto = new Produto("Produto Válido", 100.00, 5);
+            Produto produto = new Produto("Exercicio01.Produto Válido", 100.00, 5);
             produto.setQuantidadeEmEstoque(-10);
             System.out.println("✗ Não deveria chegar aqui!");
         } catch (IllegalArgumentException e) {
@@ -113,7 +120,7 @@ public class Main {
 
         // Criando um produto de exemplo
         Produto notebook = new Produto("Notebook Dell", 2500.00, 10);
-        System.out.println("Produto criado:");
+        System.out.println("Exercicio01.Produto criado:");
         System.out.println(notebook);
 
         // Teste 1: Aplicando desconto válido
@@ -248,7 +255,7 @@ public class Main {
 
         System.out.println("=== DEMONSTRAÇÃO DE POLIMORFISMO EM MEIOS DE TRANSPORTE ===\n");
 
-        // Criando lista de IMeioTransporte (polimorfismo)
+        // Criando lista de Exercicio04.IMeioTransporte (polimorfismo)
         List<IMeioTransporte> transportes = new ArrayList<>();
 
         transportes.add(new Carro("Fusca"));
@@ -279,8 +286,8 @@ public class Main {
         // Demonstração 2: Operações específicas para cada tipo
         System.out.println("\n=== OPERAÇÕES ESPECÍFICAS ===\n");
 
-        // Testando limites do Carro
-        System.out.println("--- Testando limites do Carro ---");
+        // Testando limites do Exercicio04.Carro
+        System.out.println("--- Testando limites do Exercicio04.Carro ---");
         IMeioTransporte carroEsportivo = new Carro("Porsche");
 
         try {
@@ -291,8 +298,8 @@ public class Main {
             System.out.println("❌ Erro esperado: " + e.getMessage());
         }
 
-        // Testando limites da Bicicleta
-        System.out.println("\n--- Testando limites da Bicicleta ---");
+        // Testando limites da Exercicio04.Bicicleta
+        System.out.println("\n--- Testando limites da Exercicio04.Bicicleta ---");
         IMeioTransporte bike = new Bicicleta("Profissional");
 
         try {
@@ -302,8 +309,8 @@ public class Main {
             System.out.println("❌ Erro esperado: " + e.getMessage());
         }
 
-        // Testando limites do Trem
-        System.out.println("\n--- Testando limites do Trem ---");
+        // Testando limites do Exercicio04.Trem
+        System.out.println("\n--- Testando limites do Exercicio04.Trem ---");
         IMeioTransporte trem = new Trem("Metrô");
 
         try {
@@ -408,8 +415,8 @@ public class Main {
             System.out.println("❌ Erro inesperado: " + e.getMessage());
         }
 
-        // Teste 2: Boleto vencido
-        System.out.println("\n2. Teste - Boleto vencido:");
+        // Teste 2: Exercicio05.Boleto vencido
+        System.out.println("\n2. Teste - Exercicio05.Boleto vencido:");
         try {
             FormaPagamento boletoVencido = new Boleto("00193373700000010000500940144816060680935031",
                     LocalDate.now().minusDays(1));

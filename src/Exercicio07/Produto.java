@@ -26,6 +26,6 @@ public class Produto implements Identificavel<Integer> {
 
     @Override
     public String toString() {
-        return "Produto{id=" + id + ", nome='" + nome + "', preco=" + preco + "}";
+        return "Exercicio01.Produto{id=" + id + ", nome='" + nome + "', preco=" + preco + "}";
     }
 }

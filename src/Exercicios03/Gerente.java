@@ -1,3 +1,7 @@
+package Exercicios03;
+
+import Exercicios03.Funcionario;
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
@@ -16,7 +20,7 @@ public class Gerente extends Funcionario {
 
     @Override
     public String toString() {
-        return String.format("Gerente: %s - Salário: R$ %s - Bônus: R$ %s",
+        return String.format("Exercicios03.Gerente: %s - Salário: R$ %s - Bônus: R$ %s",
                 nome,
                 salario.setScale(2, RoundingMode.HALF_UP),
                 calcularBonus());

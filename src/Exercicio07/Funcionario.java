@@ -25,6 +25,6 @@ public class Funcionario implements Identificavel<Integer> {
 
     @Override
     public String toString() {
-        return "Funcionario{id=" + id + ", nome='" + nome + "', cargo='" + cargo + "'}";
+        return "Exercicios03.Funcionario{id=" + id + ", nome='" + nome + "', cargo='" + cargo + "'}";
     }
 }

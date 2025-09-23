@@ -1,3 +1,5 @@
+package Exercicio01;
+
 class DescontoInvalidoException extends RuntimeException {
     public DescontoInvalidoException(String mensagem) {
         super(mensagem);
@@ -67,7 +69,7 @@ public class Produto {
 
     @Override
     public String toString() {
-        return String.format("Produto: %s | Preço: R$ %.2f | Estoque: %d unidades",
+        return String.format("Exercicio01.Produto: %s | Preço: R$ %.2f | Estoque: %d unidades",
                 nome, preco, quantidadeEmEstoque);
     }
 }

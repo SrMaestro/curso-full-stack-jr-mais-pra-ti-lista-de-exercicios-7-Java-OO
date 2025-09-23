@@ -52,6 +52,6 @@ public final class Produto {
 
     @Override
     public String toString() {
-        return String.format("Produto[%s] %s - %s", id, nome, preco);
+        return String.format("Exercicio01.Produto[%s] %s - %s", id, nome, preco);
     }
 }

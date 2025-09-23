@@ -1,3 +1,7 @@
+package Exercicio05;
+
+import Exercicio05.FormaPagamento;
+
 import java.math.BigDecimal;
 
 public class Pix extends FormaPagamento {

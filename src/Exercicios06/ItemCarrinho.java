@@ -8,7 +8,7 @@ public final class ItemCarrinho {
 
     public ItemCarrinho(Produto produto, int quantidade) {
         if (produto == null) {
-            throw new IllegalArgumentException("Produto não pode ser nulo");
+            throw new IllegalArgumentException("Exercicio01.Produto não pode ser nulo");
         }
         if (quantidade <= 0) {
             throw new IllegalArgumentException("Quantidade deve ser maior que zero");

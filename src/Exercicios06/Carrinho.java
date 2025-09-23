@@ -85,7 +85,7 @@ public final class Carrinho {
 
     public Carrinho removerItem(Produto produto) {
         if (produto == null) {
-            throw new IllegalArgumentException("Produto não pode ser nulo");
+            throw new IllegalArgumentException("Exercicio01.Produto não pode ser nulo");
         }
 
         List<ItemCarrinho> novosItens = this.itens.stream()
@@ -97,7 +97,7 @@ public final class Carrinho {
 
     public Carrinho atualizarQuantidade(Produto produto, int novaQuantidade) {
         if (produto == null) {
-            throw new IllegalArgumentException("Produto não pode ser nulo");
+            throw new IllegalArgumentException("Exercicio01.Produto não pode ser nulo");
         }
         if (novaQuantidade <= 0) {
             throw new IllegalArgumentException("Quantidade deve ser maior que zero");

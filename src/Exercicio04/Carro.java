@@ -1,3 +1,6 @@
+package Exercicio04;
+
+import Exercicio04.IMeioTransporte;
 
 public class Carro implements IMeioTransporte {
     private static final int VELOCIDADE_MAXIMA = 200;
@@ -20,13 +23,13 @@ public class Carro implements IMeioTransporte {
 
         if (novaVelocidade > VELOCIDADE_MAXIMA) {
             throw new OperacaoTransporteException(
-                    String.format("Carro não pode acelerar além de %d km/h. Tentativa: %d km/h",
+                    String.format("Exercicio04.Carro não pode acelerar além de %d km/h. Tentativa: %d km/h",
                             VELOCIDADE_MAXIMA, novaVelocidade)
             );
         }
 
         velocidadeAtual = novaVelocidade;
-        System.out.printf("Carro '%s' acelerou para %d km/h (+%d km/h)%n",
+        System.out.printf("Exercicio04.Carro '%s' acelerou para %d km/h (+%d km/h)%n",
                 modelo, velocidadeAtual, incremento);
     }
 
@@ -40,13 +43,13 @@ public class Carro implements IMeioTransporte {
 
         if (novaVelocidade < VELOCIDADE_MINIMA) {
             throw new OperacaoTransporteException(
-                    String.format("Carro não pode frear abaixo de %d km/h. Tentativa: %d km/h",
+                    String.format("Exercicio04.Carro não pode frear abaixo de %d km/h. Tentativa: %d km/h",
                             VELOCIDADE_MINIMA, novaVelocidade)
             );
         }
 
         velocidadeAtual = novaVelocidade;
-        System.out.printf("Carro '%s' freou para %d km/h (-%d km/h)%n",
+        System.out.printf("Exercicio04.Carro '%s' freou para %d km/h (-%d km/h)%n",
                 modelo, velocidadeAtual, decremento);
     }
 
@@ -57,11 +60,11 @@ public class Carro implements IMeioTransporte {
 
     @Override
     public String getTipo() {
-        return "Carro: " + modelo;
+        return "Exercicio04.Carro: " + modelo;
     }
 
     @Override
     public String toString() {
-        return String.format("Carro '%s' - Velocidade: %d km/h", modelo, velocidadeAtual);
+        return String.format("Exercicio04.Carro '%s' - Velocidade: %d km/h", modelo, velocidadeAtual);
     }
 }
